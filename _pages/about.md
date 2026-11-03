@@ -96,6 +96,11 @@ My long-term vision is to advance power system resilience against uncertainties.
 <h4>2026</h4>
 <div class="timeline-entry">
   <span class="date">2026-10-04</span>
+  <span class="content">Delivered a talk on "Data-Driven Dynamic Security Assessment and Monitoring for Power-Electronics-Dominated Power Systems
+" at SGO Lab of Huazhong University of Science and Technology.</span>
+</div>
+<div class="timeline-entry">
+  <span class="date">2026-10-04</span>
   <span class="content">Our paper "Nodal frequency security-constrained optimal power system virtual inertia and damping dispatch" has been accepted to IEEE Transactions on Power Systems.</span>
 </div>
 <div class="timeline-entry">
