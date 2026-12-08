@@ -95,6 +95,11 @@ My long-term vision is to advance power system resilience against uncertainties.
 
 <h4>2026</h4>
 <div class="timeline-entry">
+  <span class="date">2026-12-05</span>
+  <span class="content">Delivered a keynote speech on "Data-Driven Dynamic Security Assessment for Power-Electronics-Dominated Power Systems
+" at 2026 China Artificial Intelligence Conference.</span>
+</div>
+<div class="timeline-entry">
   <span class="date">2026-11-01</span>
   <span class="content">Delivered a talk on "Data-Driven Dynamic Security Assessment and Monitoring for Power-Electronics-Dominated Power Systems
 " at SGO Lab of Huazhong University of Science and Technology.</span>
@@ -105,7 +110,7 @@ My long-term vision is to advance power system resilience against uncertainties.
 </div>
 <div class="timeline-entry">
   <span class="date">2026-08-25</span>
-  <span class="content">Welcome Xinghao, Zhiyong and Bohui to join our group! </span>
+  <span class="content">Welcome Xinghao, Zhiyong and Bohui to our group! </span>
 </div>
 <div class="timeline-entry">
   <span class="date">2026-05-18</span>
